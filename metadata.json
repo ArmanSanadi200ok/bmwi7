@@ -1,0 +1,6 @@
+{
+  "name": "BMW 7 Series / i7 Concept Showcase",
+  "description": "A cinematic luxury automotive website showcasing the BMW 7 Series and i7 facelift concept with a reusable 439-frame scroll-driven Canvas sequence engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

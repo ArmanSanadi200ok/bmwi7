@@ -1,0 +1,9 @@
+{
+  "count": 439,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "extension": "webp",
+  "pattern": "frames/frame_{0000}.webp",
+  "source": "166197.mp4"
+}

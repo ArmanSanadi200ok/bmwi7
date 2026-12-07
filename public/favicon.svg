@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="outerRim" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#C8D4DC" />
+      <stop offset="50%" stop-color="#8C99A2" />
+      <stop offset="100%" stop-color="#566068" />
+    </linearGradient>
+    <radialGradient id="blackRing" cx="35%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#2B2E33" />
+      <stop offset="45%" stop-color="#0A0B0D" />
+      <stop offset="100%" stop-color="#020203" />
+    </radialGradient>
+    <linearGradient id="blueQuad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4AA6E0" />
+      <stop offset="100%" stop-color="#1C69D4" />
+    </linearGradient>
+    <linearGradient id="whiteQuad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#DCE3EA" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer metallic roundel bezel -->
+  <circle cx="50" cy="50" r="49" fill="url(#outerRim)" stroke="#2F353B" stroke-width="0.8" />
+
+  <!-- Black outer ring -->
+  <circle cx="50" cy="50" r="45.8" fill="url(#blackRing)" stroke="#0F1114" stroke-width="0.6" />
+
+  <!-- Inner metallic divider ring -->
+  <circle cx="50" cy="50" r="30.8" fill="url(#outerRim)" stroke="#050608" stroke-width="0.8" />
+  <circle cx="50" cy="50" r="29.2" fill="#0A0B0E" />
+
+  <!-- Four Bavarian quadrants (Top-Left & Bottom-Right Blue, Top-Right & Bottom-Left White) -->
+  <!-- Top-Left: Blue -->
+  <path d="M 48.9 48.9 L 21.4 48.9 A 27.6 27.6 0 0 1 48.9 21.4 Z" fill="url(#blueQuad)" />
+  <!-- Top-Right: White -->
+  <path d="M 51.1 48.9 L 51.1 21.4 A 27.6 27.6 0 0 1 78.6 48.9 Z" fill="url(#whiteQuad)" />
+  <!-- Bottom-Left: White -->
+  <path d="M 48.9 51.1 L 48.9 78.6 A 27.6 27.6 0 0 1 21.4 51.1 Z" fill="url(#whiteQuad)" />
+  <!-- Bottom-Right: Blue -->
+  <path d="M 51.1 51.1 L 78.6 51.1 A 27.6 27.6 0 0 1 51.1 78.6 Z" fill="url(#blueQuad)" />
+
+  <!-- BMW Wordmark Letters in Black Ring -->
+  <!-- 'M' at top center (0 deg) -->
+  <g fill="#FFFFFF">
+    <path d="M 43.2 16.5 L 43.2 5.8 L 46.8 5.8 L 50.0 13.0 L 53.2 5.8 L 56.8 5.8 L 56.8 16.5 L 54.1 16.5 L 54.1 9.5 L 51.1 16.5 L 48.9 16.5 L 45.9 9.5 L 45.9 16.5 Z" />
+
+    <!-- 'B' rotated -46 deg around center (50, 50) -->
+    <g transform="rotate(-46 50 50)">
+      <path d="M 45.0 16.5 L 45.0 5.8 L 50.6 5.8 C 52.8 5.8 54.1 6.8 54.1 8.5 C 54.1 9.7 53.4 10.5 52.3 10.9 C 53.7 11.2 54.6 12.2 54.6 13.6 C 54.6 15.4 53.1 16.5 50.7 16.5 Z M 47.7 10.1 L 50.2 10.1 C 51.1 10.1 51.6 9.6 51.6 8.9 C 51.6 8.1 51.1 7.7 50.2 7.7 L 47.7 7.7 Z M 47.7 14.5 L 50.4 14.5 C 51.4 14.5 52.0 14.0 52.0 13.2 C 52.0 12.4 51.4 11.9 50.3 11.9 L 47.7 11.9 Z" />
+    </g>
+
+    <!-- 'W' rotated +46 deg around center (50, 50) -->
+    <g transform="rotate(46 50 50)">
+      <path d="M 44.3 16.5 L 41.8 5.8 L 44.6 5.8 L 46.0 12.9 L 48.6 5.8 L 51.4 5.8 L 54.0 12.9 L 55.4 5.8 L 58.2 5.8 L 55.7 16.5 L 52.9 16.5 L 50.0 9.2 L 47.1 16.5 Z" />
+    </g>
+  </g>
+</svg>
